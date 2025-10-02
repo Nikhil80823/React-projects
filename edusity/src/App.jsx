@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import Navbar from './components/navbar/Navbar'
-import Hero from './components/hero/hero'
+import Hero from './components/hero/Hero'
 import Programs from './components/programs/programs'
 import Title from './components/Title/Title'
 import About from './components/About/About'
